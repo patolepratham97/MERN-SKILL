@@ -14,7 +14,7 @@ This project demonstrates the implementation of **CRUD operations**, **REST APIs
 ## Frontend
 
 * React.js
-* React Router DOM
+* React Router 
 * Axios
 * Tailwind CSS
 * DaisyUI
